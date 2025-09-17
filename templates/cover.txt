@@ -1,0 +1,6 @@
+Hi {name},
+
+Thank you for the update. I’ve included a brief summary below and proposed next steps. Let me know if any adjustments are helpful.
+
+Best,
+Jack
