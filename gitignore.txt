@@ -1,17 +1,19 @@
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.pkl
-
-# Virtual environment
-.venv/
-
 # Secrets
 credentials.json
 token.json
 .env
 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
 # Local output
 outbox/
+
+# macOS junk
+.DS_Store

@@ -238,4 +238,4 @@ cat outbox/1995972ea3daffe8_Action.txt
 
 ---
 
-*Built with ❤️ for Georgetown students. Keep your inbox organized and never miss an important email again!*
+*Best of luck to you. Keep in mind I put this out there for free so don't expect the world. Expect something smaller like a village.*

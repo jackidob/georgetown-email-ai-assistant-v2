@@ -28,7 +28,7 @@ python demo.py
 ```
 === Daily Digest ===
 [Action] Voter Registration Information — University Registrar (id=1995972ea3daffe8)
-[Calendar] Meeting Invitation — John Smith (id=1995955aec0becbc)  
+[Calendar] Meeting Invitation — Jack Dobson (id=1995955aec0becbc)  
 [Recruiter] Software Engineer Role — Tech Corp (id=1995921b33bc857b)
 Total: 3
 ```
@@ -85,4 +85,10 @@ See [USER_GUIDE.md](USER_GUIDE.md) for detailed instructions, examples, and trou
 - In `gmail_client.py`, uncomment `gmail.modify` / `gmail.send` scopes
 - Delete `token.json`, re-run `python cli.py auth`
 
-**Privacy note:** keep `token.json` and `credentials.json` secret. This project reads mail; do not auto-send without review.
+### Security & Privacy
+
+- **Never share or commit** `token.json` or `credentials.json`.
+- What they contain:
+  - `credentials.json`: your OAuth client ID & secret
+  - `token.json`: your Gmail access + refresh token
+- These files are already in `.gitignore`, but double-check before pushing.
