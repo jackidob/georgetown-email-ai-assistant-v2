@@ -64,3 +64,23 @@ outbox/
 
 # macOS
 .DS_Store
+
+# Secrets
+credentials.json
+token.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Venv
+.venv/
+
+# Local output
+outbox/
+
+# macOS
+.DS_Store
